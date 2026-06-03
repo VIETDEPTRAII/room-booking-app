@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-room-1: #3b82f6;
+  --color-room-2: #22c55e;
+  --color-room-3: #a855f7;
+  --color-room-4: #f97316;
+}
